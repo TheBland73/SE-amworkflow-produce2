@@ -20,7 +20,9 @@ enum GateState {
 }
 
 class AppBootstrap {
-  AppBootstrap({DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
+  AppBootstrap({DateTime Function()? clock, Database? database})
+      : _clock = clock ?? DateTime.now,
+        _db = database;
 
   final DateTime Function() _clock;
 
@@ -31,6 +33,8 @@ class AppBootstrap {
   String? errorMessage;
 
   Database? _db;
+  Future<void>? _inFlight;
+
 
   /// 已打开的数据库；仅在初始化成功后可用。
   Database? get database => _db;
@@ -38,12 +42,27 @@ class AppBootstrap {
   bool get isReady => state.value == GateState.ready;
 
   /// 执行启动流程；失败进入 [GateState.failed]，可再次调用 [retry]。
-  Future<void> run() async {
-    if (state.value == GateState.ready ||
-        state.value == GateState.loadingAssets ||
-        state.value == GateState.importing) {
-      return;
+  ///
+  /// 启动进行中重复调用会复用同一个 Future，确保调用方等待到 READY/FAILED
+  /// 后再继续（例如登录页提交前等待词库导入完成）。
+  Future<void> run() {
+    if (state.value == GateState.ready) {
+      return Future<void>.value();
     }
+    final Future<void>? pending = _inFlight;
+    if (pending != null) {
+      return pending;
+    }
+    final Future<void> task = _runOnce();
+    _inFlight = task;
+    return task.whenComplete(() {
+      if (identical(_inFlight, task)) {
+        _inFlight = null;
+      }
+    });
+  }
+
+  Future<void> _runOnce() async {
     errorCode = null;
     errorMessage = null;
     _setState(GateState.loadingAssets);
@@ -73,6 +92,7 @@ class AppBootstrap {
   Future<void> retry() async {
     if (state.value == GateState.failed) {
       _setState(GateState.idle);
+      _inFlight = null;
     }
     await run();
   }

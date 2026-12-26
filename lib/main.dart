@@ -1,20 +1,44 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import 'core/constants.dart';
 import 'pages/login_page.dart';
+import 'services/app_bootstrap.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const BeiBeiApp());
+  final AppBootstrap bootstrap = AppBootstrap();
+  runApp(BeiBeiApp(bootstrap: bootstrap));
 }
 
 /// 应用根 Widget：macOS 风格主题，首路由为登录页。
-class BeiBeiApp extends StatelessWidget {
-  const BeiBeiApp({super.key});
+///
+/// 传入 [bootstrap] 时，启动即执行数据层初始化门控
+/// （打开数据库 → 清理悬挂会话 → 首次导入词书 → READY）；
+/// 登录页提交前会等待门控就绪，失败时展示重试入口。
+class BeiBeiApp extends StatefulWidget {
+  const BeiBeiApp({super.key, this.bootstrap});
+
+  final AppBootstrap? bootstrap;
+
+  @override
+  State<BeiBeiApp> createState() => _BeiBeiAppState();
+}
+
+class _BeiBeiAppState extends State<BeiBeiApp> {
+  @override
+  void initState() {
+    super.initState();
+    final AppBootstrap? bootstrap = widget.bootstrap;
+    if (bootstrap != null) {
+      unawaited(bootstrap.run());
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = ColorScheme.fromSeed(
+    final ColorScheme colorScheme = ColorScheme.fromSeed(
       seedColor: const Color(0xFF4A90E2),
       brightness: Brightness.light,
     );
@@ -49,7 +73,7 @@ class BeiBeiApp extends StatelessWidget {
           ),
         ),
       ),
-      home: const LoginPage(),
+      home: LoginPage(bootstrap: widget.bootstrap),
     );
   }
 }
