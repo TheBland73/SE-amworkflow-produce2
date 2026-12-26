@@ -55,8 +55,9 @@ jobs:
           test -s "$APK"
           APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -n 1)"
           "$APKSIGNER" verify --verbose --print-certs "$APK"
-          unzip -l "$APK" | grep -q 'assets/flutter_assets/assets/words/cet4_high_freq.json'
-          unzip -l "$APK" | grep -q 'assets/flutter_assets/assets/words/cet6_high_freq.json'
+          unzip -l "$APK" > apk-contents.txt
+          grep -q 'assets/flutter_assets/assets/words/cet4_high_freq.json' apk-contents.txt
+          grep -q 'assets/flutter_assets/assets/words/cet6_high_freq.json' apk-contents.txt
       - name: Stage release assets
         shell: bash
         run: |
