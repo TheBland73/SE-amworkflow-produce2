@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:sqflite/sqflite.dart';
 
@@ -5,6 +7,7 @@ import '../core/app_error.dart';
 import '../core/constants.dart';
 import '../data/app_database.dart';
 import '../data/dao/pref_dao.dart';
+import '../services/app_bootstrap.dart';
 import '../widgets/macos_button.dart';
 import '../widgets/macos_scaffold.dart';
 import '../widgets/macos_text_field.dart';
@@ -14,14 +17,18 @@ import 'home_page.dart';
 /// 登录页：输入本地昵称（1~20 字符）并选择 4 个内置头像之一。
 ///
 /// 提交后把昵称与头像写入 `user_pref`，随后进入主界面 [HomePage]。
+/// 传入 [bootstrap] 时，提交前等待词库导入门控进入 READY；失败展示重试。
 class LoginPage extends StatefulWidget {
-  const LoginPage({super.key, this.database, this.clock});
+  const LoginPage({super.key, this.database, this.clock, this.bootstrap});
 
   /// 可注入的数据库；为空时使用应用本地数据库 [AppDatabase]。
   final Database? database;
 
   /// 可注入的时钟；为空时使用 [DateTime.now]。
   final DateTime Function()? clock;
+
+  /// 应用启动门控；为空时不执行自动导入（测试可注入内存库）。
+  final AppBootstrap? bootstrap;
 
   @override
   State<LoginPage> createState() => _LoginPageState();
@@ -33,6 +40,15 @@ class _LoginPageState extends State<LoginPage> {
   String? _errorText;
   bool _edited = false;
   bool _submitting = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final AppBootstrap? bootstrap = widget.bootstrap;
+    if (bootstrap != null && bootstrap.state.value == GateState.idle) {
+      unawaited(bootstrap.run());
+    }
+  }
 
   @override
   void dispose() {
@@ -80,7 +96,22 @@ class _LoginPageState extends State<LoginPage> {
     });
 
     try {
-      final Database db = await _resolveDatabase();
+      final AppBootstrap? bootstrap = widget.bootstrap;
+      if (bootstrap != null) {
+        await bootstrap.run();
+        if (!bootstrap.isReady) {
+          if (!mounted) {
+            return;
+          }
+          setState(() {
+            _submitting = false;
+            _errorText = bootstrap.errorMessage ?? '词库导入失败，请重试';
+          });
+          return;
+        }
+      }
+      final Database db =
+          bootstrap?.database ?? await _resolveDatabase();
       final AppResult nicknameResult = await PrefDao.setNickname(db, nickname);
       if (!nicknameResult.success) {
         if (!mounted) {
@@ -114,8 +145,9 @@ class _LoginPageState extends State<LoginPage> {
       await Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
           builder: (BuildContext context) => HomePage(
-            database: widget.database,
+            database: widget.database ?? bootstrap?.database,
             clock: widget.clock,
+            selfNavigate: true,
           ),
         ),
       );
@@ -212,6 +244,54 @@ class _LoginPageState extends State<LoginPage> {
                     onPressed: canSubmit ? _submit : null,
                     expand: true,
                   ),
+                  if (widget.bootstrap != null) ...<Widget>[
+                    const SizedBox(height: 12),
+                    ValueListenableBuilder<GateState>(
+                      valueListenable: widget.bootstrap!.state,
+                      builder: (BuildContext context, GateState state, _) {
+                        if (state == GateState.failed) {
+                          return Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: <Widget>[
+                              Text(
+                                widget.bootstrap!.errorMessage ?? '词库导入失败',
+                                key: const Key('login_gate_error'),
+                                textAlign: TextAlign.center,
+                                style: theme.textTheme.bodySmall?.copyWith(
+                                  color: theme.colorScheme.error,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              MacosButton(
+                                key: const Key('login_retry_button'),
+                                label: '重试导入词书',
+                                style: MacosButtonStyle.secondary,
+                                expand: true,
+                                onPressed: () {
+                                  setState(() {
+                                    _errorText = null;
+                                  });
+                                  unawaited(widget.bootstrap!.retry());
+                                },
+                              ),
+                            ],
+                          );
+                        }
+                        if (state == GateState.loadingAssets ||
+                            state == GateState.importing) {
+                          return Text(
+                            '正在准备词库…',
+                            key: const Key('login_gate_loading'),
+                            textAlign: TextAlign.center,
+                            style: theme.textTheme.bodySmall?.copyWith(
+                              color: theme.colorScheme.onSurfaceVariant,
+                            ),
+                          );
+                        }
+                        return const SizedBox.shrink();
+                      },
+                    ),
+                  ],
                 ],
               ),
             ),
