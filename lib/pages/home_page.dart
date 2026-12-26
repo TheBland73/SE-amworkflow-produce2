@@ -15,6 +15,9 @@ import '../services/sign_service.dart';
 import '../widgets/macos_button.dart';
 import '../widgets/macos_card.dart';
 import '../widgets/macos_scaffold.dart';
+import 'review_page.dart';
+import 'settings_page.dart';
+import 'study_page.dart';
 
 /// 主界面：中部展示当天单词，左下角学习入口、右下角复习入口，
 /// 顶部提供签到按钮与连续签到天数文本。
@@ -25,6 +28,7 @@ class HomePage extends StatefulWidget {
     this.clock,
     this.onStudy,
     this.onReview,
+    this.selfNavigate = false,
   });
 
   /// 可注入的数据库；为空时使用应用本地数据库 [AppDatabase]。
@@ -38,6 +42,10 @@ class HomePage extends StatefulWidget {
 
   /// 复习入口点击回调；为空时给出占位提示，由后续流程接线。
   final VoidCallback? onReview;
+
+  /// 真实应用接线：为 true 时学习/复习入口直接进入 [StudyPage] /
+  /// [ReviewPage]，返回后刷新主界面数据。
+  final bool selfNavigate;
 
   @override
   State<HomePage> createState() => _HomePageState();
@@ -238,10 +246,56 @@ class _HomePageState extends State<HomePage> {
     }
   }
 
+  Future<void> _openStudy() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (BuildContext context) => StudyPage(
+          database: widget.database,
+          clock: widget.clock,
+        ),
+      ),
+    );
+    if (mounted) {
+      await _load();
+    }
+  }
+
+  Future<void> _openReview() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (BuildContext context) => ReviewPage(
+          database: widget.database,
+          clock: widget.clock,
+        ),
+      ),
+    );
+    if (mounted) {
+      await _load();
+    }
+  }
+
+  Future<void> _openSettings() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (BuildContext context) => SettingsPage(
+          database: widget.database,
+          clock: widget.clock,
+        ),
+      ),
+    );
+    if (mounted) {
+      await _load();
+    }
+  }
+
   void _handleStudy() {
     final VoidCallback? callback = widget.onStudy;
     if (callback != null) {
       callback();
+      return;
+    }
+    if (widget.selfNavigate) {
+      _openStudy();
       return;
     }
     ScaffoldMessenger.of(context).showSnackBar(
@@ -253,6 +307,10 @@ class _HomePageState extends State<HomePage> {
     final VoidCallback? callback = widget.onReview;
     if (callback != null) {
       callback();
+      return;
+    }
+    if (widget.selfNavigate) {
+      _openReview();
       return;
     }
     ScaffoldMessenger.of(context).showSnackBar(
@@ -349,6 +407,14 @@ class _HomePageState extends State<HomePage> {
           ),
         ),
         const SizedBox(width: 8),
+        MacosButton(
+          key: const Key('home_settings_button'),
+          label: '设置',
+          icon: Icons.settings_outlined,
+          style: MacosButtonStyle.ghost,
+          onPressed: _openSettings,
+        ),
+        const SizedBox(width: 4),
         MacosButton(
           key: const Key('home_sign_in_button'),
           label: _streak.todaySigned ? '今日已签到' : '签到',
