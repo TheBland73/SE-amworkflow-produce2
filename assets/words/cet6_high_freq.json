@@ -1,0 +1,494 @@
+[
+  {
+    "word": "abolish",
+    "phonetic": "/əˈbɑːlɪʃ/",
+    "definition": "v. 废除；取消",
+    "example": "The country decided to abolish the outdated law."
+  },
+  {
+    "word": "abrupt",
+    "phonetic": "/əˈbrʌpt/",
+    "definition": "adj. 突然的；唐突的",
+    "example": "The meeting came to an abrupt end."
+  },
+  {
+    "word": "absurd",
+    "phonetic": "/əbˈsɜːrd/",
+    "definition": "adj. 荒谬的；可笑的",
+    "example": "It is absurd to blame the weather for every delay."
+  },
+  {
+    "word": "accelerate",
+    "phonetic": "/əkˈseləreɪt/",
+    "definition": "v. 加速；促进",
+    "example": "New technology may accelerate the process of discovery."
+  },
+  {
+    "word": "accessible",
+    "phonetic": "/əkˈsesəbl/",
+    "definition": "adj. 可到达的；易理解的",
+    "example": "The museum is accessible to visitors with disabilities."
+  },
+  {
+    "word": "accommodate",
+    "phonetic": "/əˈkɑːmədeɪt/",
+    "definition": "v. 容纳；适应；提供住宿",
+    "example": "The hall can accommodate up to five hundred people."
+  },
+  {
+    "word": "accumulate",
+    "phonetic": "/əˈkjuːmjəleɪt/",
+    "definition": "v. 积累；堆积",
+    "example": "Small savings accumulate into a considerable sum over time."
+  },
+  {
+    "word": "acknowledge",
+    "phonetic": "/əkˈnɑːlɪdʒ/",
+    "definition": "v. 承认；致谢；确认收到",
+    "example": "She acknowledged that the criticism was fair."
+  },
+  {
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "definition": "v. 提倡；主张 n. 拥护者",
+    "example": "Many doctors advocate regular exercise and a balanced diet."
+  },
+  {
+    "word": "aesthetic",
+    "phonetic": "/esˈθetɪk/",
+    "definition": "adj. 美学的；审美的 n. 美感",
+    "example": "The building combines practical function with aesthetic appeal."
+  },
+  {
+    "word": "allocate",
+    "phonetic": "/ˈæləkeɪt/",
+    "definition": "v. 分配；拨给",
+    "example": "The university will allocate more funds to research."
+  },
+  {
+    "word": "ambiguous",
+    "phonetic": "/æmˈbɪɡjuəs/",
+    "definition": "adj. 模棱两可的；含糊的",
+    "example": "His answer was ambiguous, so nobody knew his real plan."
+  },
+  {
+    "word": "anticipate",
+    "phonetic": "/ænˈtɪsɪpeɪt/",
+    "definition": "v. 预期；预料；期盼",
+    "example": "We anticipate a rise in demand during the holiday."
+  },
+  {
+    "word": "arbitrary",
+    "phonetic": "/ˈɑːrbɪtreri/",
+    "definition": "adj. 任意的；武断的；专横的",
+    "example": "The choice of colors was arbitrary rather than carefully planned."
+  },
+  {
+    "word": "articulate",
+    "phonetic": "/ɑːrˈtɪkjuleɪt/",
+    "definition": "v. 清楚表达 adj. 善于表达的",
+    "example": "She can articulate complex ideas in simple words."
+  },
+  {
+    "word": "assemble",
+    "phonetic": "/əˈsembl/",
+    "definition": "v. 集合；装配",
+    "example": "The students assembled in the hall for the ceremony."
+  },
+  {
+    "word": "assess",
+    "phonetic": "/əˈses/",
+    "definition": "v. 评估；估价",
+    "example": "It is difficult to assess the long-term effects of the policy."
+  },
+  {
+    "word": "coincide",
+    "phonetic": "/ˌkoʊɪnˈsaɪd/",
+    "definition": "v. 同时发生；一致",
+    "example": "My vacation happens to coincide with the festival."
+  },
+  {
+    "word": "collaborate",
+    "phonetic": "/kəˈlæbəreɪt/",
+    "definition": "v. 合作；协作",
+    "example": "Researchers from several countries collaborated on the project."
+  },
+  {
+    "word": "comprehensive",
+    "phonetic": "/ˌkɑːmprɪˈhensɪv/",
+    "definition": "adj. 综合的；全面的",
+    "example": "The report provides a comprehensive review of the industry."
+  },
+  {
+    "word": "compromise",
+    "phonetic": "/ˈkɑːmprəmaɪz/",
+    "definition": "n. 妥协；折中 v. 危及；妥协",
+    "example": "After hours of discussion, they reached a compromise."
+  },
+  {
+    "word": "conceive",
+    "phonetic": "/kənˈsiːv/",
+    "definition": "v. 构想；设想；怀孕",
+    "example": "It is hard to conceive of a world without the internet."
+  },
+  {
+    "word": "condemn",
+    "phonetic": "/kənˈdem/",
+    "definition": "v. 谴责；判刑",
+    "example": "World leaders condemned the attack on civilians."
+  },
+  {
+    "word": "confront",
+    "phonetic": "/kənˈfrʌnt/",
+    "definition": "v. 面对；对抗；使面临",
+    "example": "We must confront the problem instead of avoiding it."
+  },
+  {
+    "word": "consensus",
+    "phonetic": "/kənˈsensəs/",
+    "definition": "n. 共识；一致意见",
+    "example": "The committee reached a consensus after a long debate."
+  },
+  {
+    "word": "constrain",
+    "phonetic": "/kənˈstreɪn/",
+    "definition": "v. 限制；约束；强迫",
+    "example": "Limited resources constrain the speed of the project."
+  },
+  {
+    "word": "contemplate",
+    "phonetic": "/ˈkɑːntəmpleɪt/",
+    "definition": "v. 沉思；考虑；凝视",
+    "example": "She sat by the window and contemplated her next move."
+  },
+  {
+    "word": "contradict",
+    "phonetic": "/ˌkɑːntrəˈdɪkt/",
+    "definition": "v. 反驳；与…矛盾",
+    "example": "The latest evidence contradicts his earlier statement."
+  },
+  {
+    "word": "controversy",
+    "phonetic": "/ˈkɑːntrəvɜːrsi/",
+    "definition": "n. 争议；争论",
+    "example": "The new policy has caused considerable controversy."
+  },
+  {
+    "word": "conventional",
+    "phonetic": "/kənˈvenʃənl/",
+    "definition": "adj. 传统的；常规的",
+    "example": "Conventional methods are not always the most effective."
+  },
+  {
+    "word": "correspond",
+    "phonetic": "/ˌkɔːrəˈspɑːnd/",
+    "definition": "v. 相符合；通信；相当于",
+    "example": "The results correspond closely with our predictions."
+  },
+  {
+    "word": "credible",
+    "phonetic": "/ˈkredəbl/",
+    "definition": "adj. 可信的；可靠的",
+    "example": "We need credible evidence before drawing a conclusion."
+  },
+  {
+    "word": "deteriorate",
+    "phonetic": "/dɪˈtɪriəreɪt/",
+    "definition": "v. 恶化；退化",
+    "example": "His health began to deteriorate after months of overwork."
+  },
+  {
+    "word": "deviate",
+    "phonetic": "/ˈdiːvieɪt/",
+    "definition": "v. 偏离；背离",
+    "example": "The aircraft deviated from its usual route."
+  },
+  {
+    "word": "diminish",
+    "phonetic": "/dɪˈmɪnɪʃ/",
+    "definition": "v. 减少；削弱",
+    "example": "Nothing can diminish the importance of her contribution."
+  },
+  {
+    "word": "discriminate",
+    "phonetic": "/dɪˈskrɪmɪneɪt/",
+    "definition": "v. 区别；歧视；辨别",
+    "example": "The law forbids employers to discriminate on grounds of age."
+  },
+  {
+    "word": "distort",
+    "phonetic": "/dɪˈstɔːrt/",
+    "definition": "v. 扭曲；歪曲；使变形",
+    "example": "The report distorted the facts to attract attention."
+  },
+  {
+    "word": "diverse",
+    "phonetic": "/daɪˈvɜːrs/",
+    "definition": "adj. 不同的；多样的",
+    "example": "The city is home to people from diverse cultural backgrounds."
+  },
+  {
+    "word": "elaborate",
+    "phonetic": "/ɪˈlæbərət/",
+    "definition": "adj. 精心制作的；详尽的 v. 详细说明",
+    "example": "Could you elaborate on your proposal?"
+  },
+  {
+    "word": "eliminate",
+    "phonetic": "/ɪˈlɪmɪneɪt/",
+    "definition": "v. 消除；淘汰",
+    "example": "The new system will eliminate many unnecessary steps."
+  },
+  {
+    "word": "empirical",
+    "phonetic": "/ɪmˈpɪrɪkl/",
+    "definition": "adj. 以实验为依据的；经验的",
+    "example": "The theory is supported by empirical evidence."
+  },
+  {
+    "word": "endeavor",
+    "phonetic": "/ɪnˈdevər/",
+    "definition": "n. 努力；尝试 v. 尽力",
+    "example": "Scientists endeavor to find a cure for the disease."
+  },
+  {
+    "word": "enhance",
+    "phonetic": "/ɪnˈhæns/",
+    "definition": "v. 提高；增强",
+    "example": "Regular reading can enhance your vocabulary."
+  },
+  {
+    "word": "entail",
+    "phonetic": "/ɪnˈteɪl/",
+    "definition": "v. 牵涉；需要；使必然",
+    "example": "The job entails frequent travel abroad."
+  },
+  {
+    "word": "equivalent",
+    "phonetic": "/ɪˈkwɪvələnt/",
+    "definition": "adj. 相等的；相当的 n. 等价物",
+    "example": "One kilometer is equivalent to one thousand meters."
+  },
+  {
+    "word": "eradicate",
+    "phonetic": "/ɪˈrædɪkeɪt/",
+    "definition": "v. 根除；消灭",
+    "example": "The campaign aims to eradicate hunger in the region."
+  },
+  {
+    "word": "exaggerate",
+    "phonetic": "/ɪɡˈzædʒəreɪt/",
+    "definition": "v. 夸大；夸张",
+    "example": "Do not exaggerate the difficulty before you try."
+  },
+  {
+    "word": "explicit",
+    "phonetic": "/ɪkˈsplɪsɪt/",
+    "definition": "adj. 明确的；直言的",
+    "example": "The instructions were explicit and easy to follow."
+  },
+  {
+    "word": "exploit",
+    "phonetic": "/ɪkˈsplɔɪt/",
+    "definition": "v. 利用；开发；剥削 n. 功绩",
+    "example": "We should exploit solar energy more effectively."
+  },
+  {
+    "word": "facilitate",
+    "phonetic": "/fəˈsɪlɪteɪt/",
+    "definition": "v. 促进；使便利",
+    "example": "The new bridge will facilitate trade between the towns."
+  },
+  {
+    "word": "fluctuate",
+    "phonetic": "/ˈflʌktʃueɪt/",
+    "definition": "v. 波动；起伏",
+    "example": "Fruit prices fluctuate with the seasons."
+  },
+  {
+    "word": "formulate",
+    "phonetic": "/ˈfɔːrmjuleɪt/",
+    "definition": "v. 制定；规划；阐明",
+    "example": "The team formulated a strategy to enter the new market."
+  },
+  {
+    "word": "fragile",
+    "phonetic": "/ˈfrædʒl/",
+    "definition": "adj. 易碎的；脆弱的",
+    "example": "The ecosystem of the island is extremely fragile."
+  },
+  {
+    "word": "hierarchy",
+    "phonetic": "/ˈhaɪərɑːrki/",
+    "definition": "n. 等级制度；层级",
+    "example": "She rose quickly through the hierarchy of the company."
+  },
+  {
+    "word": "hypothesis",
+    "phonetic": "/haɪˈpɑːθəsɪs/",
+    "definition": "n. 假说；假设",
+    "example": "The experiment was designed to test his hypothesis."
+  },
+  {
+    "word": "implement",
+    "phonetic": "/ˈɪmplɪment/",
+    "definition": "v. 实施；执行 n. 工具",
+    "example": "The school will implement the new rules next term."
+  },
+  {
+    "word": "implicit",
+    "phonetic": "/ɪmˈplɪsɪt/",
+    "definition": "adj. 含蓄的；隐含的；绝对的",
+    "example": "Her words carried an implicit warning."
+  },
+  {
+    "word": "incentive",
+    "phonetic": "/ɪnˈsentɪv/",
+    "definition": "n. 激励；动机；奖励",
+    "example": "Lower taxes provide an incentive for small businesses."
+  },
+  {
+    "word": "inevitable",
+    "phonetic": "/ɪnˈevɪtəbl/",
+    "definition": "adj. 不可避免的；必然发生的",
+    "example": "Change is inevitable in a rapidly developing society."
+  },
+  {
+    "word": "infer",
+    "phonetic": "/ɪnˈfɜːr/",
+    "definition": "v. 推断；推论",
+    "example": "From his silence we inferred that he disagreed."
+  },
+  {
+    "word": "integrate",
+    "phonetic": "/ˈɪntɪɡreɪt/",
+    "definition": "v. 整合；使融入",
+    "example": "The program integrates theory with practical training."
+  },
+  {
+    "word": "intrinsic",
+    "phonetic": "/ɪnˈtrɪnzɪk/",
+    "definition": "adj. 固有的；内在的",
+    "example": "Curiosity has intrinsic value in learning."
+  },
+  {
+    "word": "manipulate",
+    "phonetic": "/məˈnɪpjuleɪt/",
+    "definition": "v. 操纵；操作；摆布",
+    "example": "Some advertisements manipulate people's emotions."
+  },
+  {
+    "word": "mitigate",
+    "phonetic": "/ˈmɪtɪɡeɪt/",
+    "definition": "v. 缓和；减轻",
+    "example": "Planting trees can mitigate the effects of climate change."
+  },
+  {
+    "word": "obscure",
+    "phonetic": "/əbˈskjʊr/",
+    "definition": "adj. 晦涩的；不著名的 v. 遮掩",
+    "example": "The meaning of the poem is deliberately obscure."
+  },
+  {
+    "word": "obstacle",
+    "phonetic": "/ˈɑːbstəkl/",
+    "definition": "n. 障碍；妨碍",
+    "example": "Fear of failure can be a major obstacle to progress."
+  },
+  {
+    "word": "paradox",
+    "phonetic": "/ˈpærədɑːks/",
+    "definition": "n. 悖论；自相矛盾的情况",
+    "example": "It is a paradox that busy people often get more done."
+  },
+  {
+    "word": "perceive",
+    "phonetic": "/pərˈsiːv/",
+    "definition": "v. 察觉；理解；认为",
+    "example": "Different people perceive the same event differently."
+  },
+  {
+    "word": "persist",
+    "phonetic": "/pərˈsɪst/",
+    "definition": "v. 坚持；持续存在",
+    "example": "If the pain persists, you should see a doctor."
+  },
+  {
+    "word": "preliminary",
+    "phonetic": "/prɪˈlɪmɪneri/",
+    "definition": "adj. 初步的；预备的 n. 初赛",
+    "example": "The preliminary results are encouraging."
+  },
+  {
+    "word": "prevalent",
+    "phonetic": "/ˈprevələnt/",
+    "definition": "adj. 流行的；普遍存在的",
+    "example": "This attitude is still prevalent among young people."
+  },
+  {
+    "word": "profound",
+    "phonetic": "/prəˈfaʊnd/",
+    "definition": "adj. 深刻的；深远的；渊博的",
+    "example": "The invention had a profound influence on modern life."
+  },
+  {
+    "word": "reinforce",
+    "phonetic": "/ˌriːɪnˈfɔːrs/",
+    "definition": "v. 加强；巩固；强化",
+    "example": "Reviewing at intervals reinforces your memory."
+  },
+  {
+    "word": "reluctant",
+    "phonetic": "/rɪˈlʌktənt/",
+    "definition": "adj. 不情愿的；勉强的",
+    "example": "He was reluctant to admit that he needed help."
+  },
+  {
+    "word": "speculate",
+    "phonetic": "/ˈspekjuleɪt/",
+    "definition": "v. 推测；投机",
+    "example": "It is too early to speculate about the outcome."
+  },
+  {
+    "word": "subsequent",
+    "phonetic": "/ˈsʌbsɪkwənt/",
+    "definition": "adj. 随后的；后来的",
+    "example": "The first meeting was followed by subsequent discussions."
+  },
+  {
+    "word": "substantial",
+    "phonetic": "/səbˈstænʃl/",
+    "definition": "adj. 大量的；实质的；坚固的",
+    "example": "The company made a substantial investment in research."
+  },
+  {
+    "word": "susceptible",
+    "phonetic": "/səˈseptəbl/",
+    "definition": "adj. 易受影响的；易感染的",
+    "example": "Children are more susceptible to colds in winter."
+  },
+  {
+    "word": "sustainable",
+    "phonetic": "/səˈsteɪnəbl/",
+    "definition": "adj. 可持续的；能长期维持的",
+    "example": "The city is investing in sustainable transport."
+  },
+  {
+    "word": "transcend",
+    "phonetic": "/trænˈsend/",
+    "definition": "v. 超越；胜过",
+    "example": "Music can transcend the boundaries of language and culture."
+  },
+  {
+    "word": "undermine",
+    "phonetic": "/ˌʌndərˈmaɪn/",
+    "definition": "v. 逐渐削弱；暗中破坏",
+    "example": "Constant criticism can undermine a child's confidence."
+  },
+  {
+    "word": "volatile",
+    "phonetic": "/ˈvɑːlətl/",
+    "definition": "adj. 易变的；不稳定的；易挥发的",
+    "example": "Oil prices can be volatile in times of crisis."
+  }
+]

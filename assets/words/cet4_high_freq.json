@@ -1,0 +1,476 @@
+[
+  {
+    "word": "abandon",
+    "phonetic": "/əˈbændən/",
+    "definition": "v. 放弃；抛弃",
+    "example": "Never abandon your dream when things get hard."
+  },
+  {
+    "word": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "definition": "n. 能力；才能",
+    "example": "She has the ability to learn new languages quickly."
+  },
+  {
+    "word": "absorb",
+    "phonetic": "/əbˈzɔːrb/",
+    "definition": "v. 吸收；理解",
+    "example": "Plants absorb water through their roots."
+  },
+  {
+    "word": "abstract",
+    "phonetic": "/ˈæbstrækt/",
+    "definition": "adj. 抽象的 n. 摘要",
+    "example": "The idea is abstract, so the teacher used a picture."
+  },
+  {
+    "word": "academic",
+    "phonetic": "/ˌækəˈdemɪk/",
+    "definition": "adj. 学术的；学业的",
+    "example": "Good time management helps academic success."
+  },
+  {
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "definition": "v. 接受；认可",
+    "example": "I accept your invitation with pleasure."
+  },
+  {
+    "word": "access",
+    "phonetic": "/ˈækses/",
+    "definition": "n. 通道；使用权 v. 访问",
+    "example": "Students have free access to the library."
+  },
+  {
+    "word": "accident",
+    "phonetic": "/ˈæksɪdənt/",
+    "definition": "n. 事故；意外",
+    "example": "He was late because of a traffic accident."
+  },
+  {
+    "word": "accompany",
+    "phonetic": "/əˈkʌmpəni/",
+    "definition": "v. 陪伴；伴随",
+    "example": "I will accompany you to the station."
+  },
+  {
+    "word": "accomplish",
+    "phonetic": "/əˈkɑːmplɪʃ/",
+    "definition": "v. 完成；实现",
+    "example": "We can accomplish this task by working together."
+  },
+  {
+    "word": "account",
+    "phonetic": "/əˈkaʊnt/",
+    "definition": "n. 账户；描述 v. 解释",
+    "example": "Please take the cost into account."
+  },
+  {
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "definition": "adj. 准确的；精确的",
+    "example": "The report gives an accurate picture of the market."
+  },
+  {
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "definition": "v. 达到；实现",
+    "example": "You can achieve your goal with steady effort."
+  },
+  {
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪər/",
+    "definition": "v. 获得；学到",
+    "example": "Children acquire language by listening and speaking."
+  },
+  {
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "definition": "v. 适应；改编",
+    "example": "It takes time to adapt to a new environment."
+  },
+  {
+    "word": "adequate",
+    "phonetic": "/ˈædɪkwət/",
+    "definition": "adj. 足够的；适当的",
+    "example": "Make sure you get adequate sleep before the exam."
+  },
+  {
+    "word": "adjust",
+    "phonetic": "/əˈdʒʌst/",
+    "definition": "v. 调整；适应",
+    "example": "You can adjust the screen brightness in settings."
+  },
+  {
+    "word": "admire",
+    "phonetic": "/ədˈmaɪər/",
+    "definition": "v. 钦佩；欣赏",
+    "example": "I admire her courage to speak the truth."
+  },
+  {
+    "word": "admit",
+    "phonetic": "/ədˈmɪt/",
+    "definition": "v. 承认；准许进入",
+    "example": "He admitted that he had made a mistake."
+  },
+  {
+    "word": "adopt",
+    "phonetic": "/əˈdɑːpt/",
+    "definition": "v. 采用；收养",
+    "example": "The school decided to adopt a new teaching method."
+  },
+  {
+    "word": "advance",
+    "phonetic": "/ədˈvæns/",
+    "definition": "v. 前进；促进 n. 进步",
+    "example": "Technology continues to advance at a rapid pace."
+  },
+  {
+    "word": "advantage",
+    "phonetic": "/ədˈvæntɪdʒ/",
+    "definition": "n. 优势；有利条件",
+    "example": "Speaking two languages is a great advantage."
+  },
+  {
+    "word": "affect",
+    "phonetic": "/əˈfekt/",
+    "definition": "v. 影响；感动",
+    "example": "Lack of sleep can affect your memory."
+  },
+  {
+    "word": "afford",
+    "phonetic": "/əˈfɔːrd/",
+    "definition": "v. 负担得起；提供",
+    "example": "Many students cannot afford an expensive apartment."
+  },
+  {
+    "word": "agree",
+    "phonetic": "/əˈɡriː/",
+    "definition": "v. 同意；一致",
+    "example": "I agree with your point of view."
+  },
+  {
+    "word": "allow",
+    "phonetic": "/əˈlaʊ/",
+    "definition": "v. 允许；给予",
+    "example": "Parents should allow children to explore nature."
+  },
+  {
+    "word": "analyze",
+    "phonetic": "/ˈænəlaɪz/",
+    "definition": "v. 分析；解析",
+    "example": "We need to analyze the data carefully."
+  },
+  {
+    "word": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "definition": "v. 宣布；通告",
+    "example": "The company will announce the results tomorrow."
+  },
+  {
+    "word": "annual",
+    "phonetic": "/ˈænjuəl/",
+    "definition": "adj. 每年的 n. 年刊",
+    "example": "The annual sports meeting is held in autumn."
+  },
+  {
+    "word": "anxious",
+    "phonetic": "/ˈæŋkʃəs/",
+    "definition": "adj. 焦虑的；渴望的",
+    "example": "She felt anxious before her first interview."
+  },
+  {
+    "word": "apologize",
+    "phonetic": "/əˈpɑːlədʒaɪz/",
+    "definition": "v. 道歉",
+    "example": "You should apologize for arriving so late."
+  },
+  {
+    "word": "apparent",
+    "phonetic": "/əˈpærənt/",
+    "definition": "adj. 明显的；表面上的",
+    "example": "It became apparent that we needed a new plan."
+  },
+  {
+    "word": "appeal",
+    "phonetic": "/əˈpiːl/",
+    "definition": "n. 吸引力；呼吁 v. 吸引",
+    "example": "The idea of traveling alone appeals to me."
+  },
+  {
+    "word": "apply",
+    "phonetic": "/əˈplaɪ/",
+    "definition": "v. 申请；应用",
+    "example": "She plans to apply for a scholarship next month."
+  },
+  {
+    "word": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "definition": "v. 感激；欣赏",
+    "example": "I really appreciate your help with the project."
+  },
+  {
+    "word": "approach",
+    "phonetic": "/əˈproʊtʃ/",
+    "definition": "n. 方法；接近 v. 靠近",
+    "example": "We need a different approach to this problem."
+  },
+  {
+    "word": "appropriate",
+    "phonetic": "/əˈproʊpriət/",
+    "definition": "adj. 合适的；恰当的",
+    "example": "Choose appropriate words for a formal letter."
+  },
+  {
+    "word": "approve",
+    "phonetic": "/əˈpruːv/",
+    "definition": "v. 赞成；批准",
+    "example": "The committee will approve the budget this week."
+  },
+  {
+    "word": "argue",
+    "phonetic": "/ˈɑːrɡjuː/",
+    "definition": "v. 争论；主张",
+    "example": "They often argue about small things."
+  },
+  {
+    "word": "arrange",
+    "phonetic": "/əˈreɪndʒ/",
+    "definition": "v. 安排；整理",
+    "example": "Could you arrange a meeting for Friday afternoon?"
+  },
+  {
+    "word": "avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "definition": "v. 避免；避开",
+    "example": "Try to avoid making the same mistake twice."
+  },
+  {
+    "word": "balance",
+    "phonetic": "/ˈbæləns/",
+    "definition": "n. 平衡；余额 v. 使平衡",
+    "example": "It is important to balance study and rest."
+  },
+  {
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "definition": "n. 利益；好处 v. 有益于",
+    "example": "Regular exercise can benefit both body and mind."
+  },
+  {
+    "word": "challenge",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "definition": "n. 挑战 v. 向…挑战",
+    "example": "Learning a language well is a rewarding challenge."
+  },
+  {
+    "word": "community",
+    "phonetic": "/kəˈmjuːnəti/",
+    "definition": "n. 社区；群体",
+    "example": "Volunteers helped clean the local community."
+  },
+  {
+    "word": "compare",
+    "phonetic": "/kəmˈper/",
+    "definition": "v. 比较；对比",
+    "example": "Do not compare yourself with others all the time."
+  },
+  {
+    "word": "concentrate",
+    "phonetic": "/ˈkɑːnsntreɪt/",
+    "definition": "v. 集中；专心",
+    "example": "It is hard to concentrate in a noisy room."
+  },
+  {
+    "word": "concern",
+    "phonetic": "/kənˈsɜːrn/",
+    "definition": "n. 关心；担忧 v. 涉及",
+    "example": "Environmental protection is a concern for everyone."
+  },
+  {
+    "word": "conclude",
+    "phonetic": "/kənˈkluːd/",
+    "definition": "v. 得出结论；结束",
+    "example": "I conclude from the evidence that he is right."
+  },
+  {
+    "word": "conduct",
+    "phonetic": "/kənˈdʌkt/",
+    "definition": "v. 进行；引导 n. 行为",
+    "example": "The team will conduct a survey among students."
+  },
+  {
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːrm/",
+    "definition": "v. 确认；证实",
+    "example": "Please confirm your booking by email."
+  },
+  {
+    "word": "consider",
+    "phonetic": "/kənˈsɪdər/",
+    "definition": "v. 考虑；认为",
+    "example": "You should consider all the choices before deciding."
+  },
+  {
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "definition": "v. 贡献；促成",
+    "example": "Everyone can contribute to protecting the environment."
+  },
+  {
+    "word": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "definition": "adj. 方便的；便利的",
+    "example": "Online shopping is convenient for busy people."
+  },
+  {
+    "word": "crucial",
+    "phonetic": "/ˈkruːʃl/",
+    "definition": "adj. 至关重要的；关键的",
+    "example": "Good communication is crucial to teamwork."
+  },
+  {
+    "word": "curious",
+    "phonetic": "/ˈkjʊriəs/",
+    "definition": "adj. 好奇的；稀奇古怪的",
+    "example": "Children are naturally curious about the world."
+  },
+  {
+    "word": "decline",
+    "phonetic": "/dɪˈklaɪn/",
+    "definition": "v. 下降；拒绝 n. 衰退",
+    "example": "The number of accidents began to decline."
+  },
+  {
+    "word": "define",
+    "phonetic": "/dɪˈfaɪn/",
+    "definition": "v. 定义；明确",
+    "example": "It is not easy to define happiness in one sentence."
+  },
+  {
+    "word": "demand",
+    "phonetic": "/dɪˈmænd/",
+    "definition": "n. 需求；要求 v. 要求",
+    "example": "There is a growing demand for clean energy."
+  },
+  {
+    "word": "depend",
+    "phonetic": "/dɪˈpend/",
+    "definition": "v. 依靠；取决于",
+    "example": "Whether we go out depends on the weather."
+  },
+  {
+    "word": "describe",
+    "phonetic": "/dɪˈskraɪb/",
+    "definition": "v. 描述；形容",
+    "example": "Can you describe what happened that night?"
+  },
+  {
+    "word": "develop",
+    "phonetic": "/dɪˈveləp/",
+    "definition": "v. 发展；培养；开发",
+    "example": "Reading widely helps develop critical thinking."
+  },
+  {
+    "word": "distinguish",
+    "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+    "definition": "v. 区分；辨别",
+    "example": "It is important to distinguish facts from opinions."
+  },
+  {
+    "word": "effective",
+    "phonetic": "/ɪˈfektɪv/",
+    "definition": "adj. 有效的；生效的",
+    "example": "A clear plan is more effective than hurried work."
+  },
+  {
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃnt/",
+    "definition": "adj. 高效的；有能力的",
+    "example": "Public transport is an efficient way to travel in cities."
+  },
+  {
+    "word": "encourage",
+    "phonetic": "/ɪnˈkɜːrɪdʒ/",
+    "definition": "v. 鼓励；促进",
+    "example": "Teachers should encourage students to ask questions."
+  },
+  {
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "definition": "n. 环境；周围状况",
+    "example": "We must protect the environment for future generations."
+  },
+  {
+    "word": "essential",
+    "phonetic": "/ɪˈsenʃl/",
+    "definition": "adj. 必要的；本质的 n. 要素",
+    "example": "Water is essential to all living things."
+  },
+  {
+    "word": "establish",
+    "phonetic": "/ɪˈstæblɪʃ/",
+    "definition": "v. 建立；确立；证实",
+    "example": "The club was established ten years ago."
+  },
+  {
+    "word": "evaluate",
+    "phonetic": "/ɪˈvæljueɪt/",
+    "definition": "v. 评估；评价",
+    "example": "Teachers evaluate our progress in several ways."
+  },
+  {
+    "word": "evidence",
+    "phonetic": "/ˈevɪdəns/",
+    "definition": "n. 证据；迹象",
+    "example": "There is strong evidence that exercise improves mood."
+  },
+  {
+    "word": "expand",
+    "phonetic": "/ɪkˈspænd/",
+    "definition": "v. 扩大；展开",
+    "example": "The company plans to expand its business overseas."
+  },
+  {
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "definition": "n. 经验；经历 v. 体验",
+    "example": "Travel gives us valuable experience."
+  },
+  {
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "definition": "v. 解释；说明",
+    "example": "Could you explain this rule again, please?"
+  },
+  {
+    "word": "familiar",
+    "phonetic": "/fəˈmɪliər/",
+    "definition": "adj. 熟悉的；常见的",
+    "example": "The song sounds familiar, but I forget its name."
+  },
+  {
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃər/",
+    "definition": "n. 特征；特色 v. 以…为特色",
+    "example": "The main feature of the phone is its long battery life."
+  },
+  {
+    "word": "focus",
+    "phonetic": "/ˈfoʊkəs/",
+    "definition": "v. 集中；聚焦 n. 焦点",
+    "example": "Turn off notifications so you can focus on reading."
+  },
+  {
+    "word": "frequent",
+    "phonetic": "/ˈfriːkwənt/",
+    "definition": "adj. 频繁的；经常的",
+    "example": "Frequent short reviews help you remember words."
+  },
+  {
+    "word": "generate",
+    "phonetic": "/ˈdʒenəreɪt/",
+    "definition": "v. 产生；引起",
+    "example": "Wind can generate a large amount of electricity."
+  }
+]
