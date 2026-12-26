@@ -1,0 +1,34 @@
+name: bei_bei_word
+description: 贝贝单词 - 面向安卓用户的背单词软件
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  sqflite: ^2.4.8
+  # 2.2.1 自带 Windows 端 sqlite3.dll，且提供稳定的离线测试能力；
+  # 更高版本改用 native-assets hook 联网下载二进制，离线环境不可用。
+  sqflite_common_ffi: 2.2.1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/books/cet4_high_freq.json
+    - assets/books/cet6_high_freq.json
+    - assets/images/avatar_1.png
+    - assets/images/avatar_2.png
+    - assets/images/avatar_3.png
+    - assets/images/avatar_4.png
