@@ -1,0 +1,20 @@
+{
+  "bookId": "cet6",
+  "bookName": "CET-6 高频词",
+  "level": "CET6",
+  "version": "2024.1",
+  "words": [
+    {"word": "abolish", "phonetic": "əˈbɒlɪʃ", "meaning": "v. 废除；取消", "sentence": "The government decided to abolish the tax."},
+    {"word": "abundant", "phonetic": "əˈbʌndənt", "meaning": "adj. 丰富的；充裕的", "sentence": "The region is abundant in natural resources."},
+    {"word": "accelerate", "phonetic": "əkˈseləreɪt", "meaning": "v. 加速；促进", "sentence": "The car accelerated smoothly."},
+    {"word": "accessory", "phonetic": "əkˈsesəri", "meaning": "n. 配件；附件", "sentence": "This camera comes with several accessories."},
+    {"word": "acclaim", "phonetic": "əˈkleɪm", "meaning": "v. 称赞；欢呼 n. 赞誉", "sentence": "The novel received critical acclaim."},
+    {"word": "accommodate", "phonetic": "əˈkɒmədeɪt", "meaning": "v. 容纳；提供住宿；适应", "sentence": "The hotel can accommodate 500 guests."},
+    {"word": "accumulate", "phonetic": "əˈkjuːmjəleɪt", "meaning": "v. 积累；积聚", "sentence": "Dust accumulates quickly on the shelf."},
+    {"word": "acknowledge", "phonetic": "əkˈnɒlɪdʒ", "meaning": "v. 承认；感谢", "sentence": "He acknowledged his mistake."},
+    {"word": "acquisition", "phonetic": "ˌækwɪˈzɪʃn", "meaning": "n. 获取；收购", "sentence": "Language acquisition begins in early childhood."},
+    {"word": "adhere", "phonetic": "ədˈhɪə(r)", "meaning": "v. 坚持；黏附", "sentence": "We must adhere to the safety rules."},
+    {"word": "advocate", "phonetic": "ˈædvəkeɪt", "meaning": "v. 提倡；拥护 n. 拥护者", "sentence": "Many experts advocate a balanced diet."},
+    {"word": "aesthetic", "phonetic": "iːsˈθetɪk", "meaning": "adj. 美学的；审美的", "sentence": "The design has great aesthetic value."}
+  ]
+}
